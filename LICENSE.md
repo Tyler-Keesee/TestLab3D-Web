@@ -1,6 +1,6 @@
-# TestLab 3D — Proprietary Software
+﻿# TestLab 3D â€” Proprietary Software
 
-Copyright © 2026 Tyler Keesee. All rights reserved.
+Copyright Â© 2026 Tyler Keesee. All rights reserved.
 
 TestLab 3D is proprietary software. Unauthorized reproduction, modification, distribution, sublicensing, commercialization or redistribution of the proprietary portions of this software is prohibited except with prior written permission from the copyright holder or as permitted by applicable law.
 
