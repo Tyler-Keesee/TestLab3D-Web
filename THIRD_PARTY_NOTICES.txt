@@ -13,7 +13,8 @@ Measuring Tape 01 by Kuutti Siitonen, published by Poly Haven.
 Asset: https://polyhaven.com/a/measuring_tape_01
 License: CC0 1.0 Universal (CC0-1.0).
 https://creativecommons.org/publicdomain/zero/1.0/
-Original glTF and 1K texture files, displayed at schematic bench scale.
+Original glTF, ARM and normal maps. The 1K color map is a CC0 derivative
+with the wordmark and QC text removed. Displayed at schematic bench scale.
 
 Heat Gun and Soldering Iron by Mint Modeler, published by Mint.
 https://mint.gg/free-3d-models/heat-gun
