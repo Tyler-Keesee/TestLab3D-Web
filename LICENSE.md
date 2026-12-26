@@ -1,4 +1,4 @@
-﻿# TestLab 3D â€” Proprietary Software
+﻿# TestLab 3D  Proprietary Software
 
 Copyright Â© 2026 Tyler Keesee. All rights reserved.
 
