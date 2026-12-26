@@ -1,4 +1,4 @@
-﻿# TestLab 3D  Proprietary Software
+# TestLab 3D — Proprietary Software
 
 Copyright © 2026 Tyler Keesee. All rights reserved.
 
@@ -11,4 +11,3 @@ Third-party libraries, models, textures, fonts and other assets remain governed 
 TestLab 3D is provided for educational and simulated engineering purposes. It is not certified for physical electrical testing or product acceptance.
 
 THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
-
